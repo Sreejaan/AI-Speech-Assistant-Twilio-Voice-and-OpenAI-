@@ -101,6 +101,3 @@ The system is designed to handle "barging in." When the user begins speaking:
 
 ---
 
-### ⚡ Professional Advice
-Since you are balancing specialized projects with your academic thesis, try this: 
-**Don’t just deploy the code—explain it.** Before moving to the next feature, try to sketch the WebSocket handshake on paper. Mastering the "why" behind the streaming logic is what differentiates an engineer from a developer during high-level interviews.
